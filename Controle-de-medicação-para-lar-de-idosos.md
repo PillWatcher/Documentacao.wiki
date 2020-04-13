@@ -1,5 +1,3 @@
-## Controle de medicação para lar de idosos 
-
 #### Disciplina:
  Projeto Integrador 2
 
