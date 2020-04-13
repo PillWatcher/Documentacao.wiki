@@ -1,1 +1,101 @@
-.
+﻿<h3 align="center">Documentação</h3>
+
+[![logo](https://uploaddeimagens.com.br/imagens/laC0ZtI](https://github.com/PI2-Grupo-3/Documentacao/wiki)
+
+
+#### Gerencia
+
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
+
+- [:pencil: Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/metodologia)
+
+- [:pencil: Plano de Comunicação](https://github.com/PI2-Grupo-3/Documentacao/wiki/plano-comunicacao)
+
+- [:pencil: Plano de Gerenciamento de Custos](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos)
+
+- [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/riscos)
+
+- [:pencil: Termo de Abertura do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/tap)
+
+- [:pencil: Estrutura Analítica do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/eap)
+
+
+#### Solução Estrutural
+
+##### Gerenciamento
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
+
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-estruturas)
+
+##### Produto
+
+###### Estrutura do Projeto
+
+
+
+#### Solução Energética
+
+##### Gerenciamento
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
+
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
+
+##### Produto
+
+###### Estrutura do Projeto
+
+#### Solução Tecnológica
+
+##### Gerenciamento
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
+
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
+
+##### Produto
+
+###### Estrutura do Projeto
+
+#### Solução Eletrônica
+
+##### Gerenciamento
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
+
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-software)
+
+##### Projeto
+
+###### Escopo do Produto
+- [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
+
+- [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-visao)
+
+- [:pencil: Documento de Arquitetura](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-arquitetura)
+
+- [:pencil: Sprints](https://github.com/PI2-Grupo-3/Documentacao/wiki/sprints)
+
+###### Gerencia do repositório
+- [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/folha-estilo)
+
+- [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/branchs)
+
+##### Produto
+
+###### Elicitação de requisitos
+- [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
+
+- [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
+
+- [:pencil: Protótipo](https://github.com/PI2-Grupo-3/Documentacao/wiki/prototipo)
+
+###### Priorização de requisitos
+- [:pencil: MoSCoW](https://github.com/PI2-Grupo-3/Documentacao/wiki/moscow)
+
+###### Modelagem dos requisitos
+- [:pencil: Backlog do Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/backlog)
+
+- [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
+
+###### Testes
+- [:pencil: Testes de Usabilidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-usabilidade)
+
+- [:pencil: Testes Unitário](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-unitario)
