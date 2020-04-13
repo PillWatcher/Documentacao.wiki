@@ -29,8 +29,6 @@
 
 ##### Produto
 
-###### Estrutura do Projeto
-
 
 
 #### Solução Energética
@@ -42,9 +40,8 @@
 
 ##### Produto
 
-###### Estrutura do Projeto
 
-#### Solução Tecnológica
+#### Solução Eletrônica
 
 ##### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
@@ -53,9 +50,8 @@
 
 ##### Produto
 
-###### Estrutura do Projeto
 
-#### Solução Eletrônica
+#### Solução Tecnológica
 
 ##### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
