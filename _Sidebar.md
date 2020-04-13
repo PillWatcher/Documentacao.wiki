@@ -3,7 +3,7 @@
 ![](https://uploaddeimagens.com.br/images/002/586/643/original/idosos.png?1586801759)
 
 
-#### Gerencia
+## Gerencia
 
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
 
@@ -20,47 +20,45 @@
 - [:pencil: Estrutura Analítica do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/eap)
 
 
-#### Solução Estrutural
+## Solução Estrutural :bridge_at_night:
 
-##### Gerenciamento
+#### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-estruturas)
 
-##### Produto
+#### Produto
 
+## Solução Energética :bulb:
 
-
-#### Solução Energética
-
-##### Gerenciamento
+#### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
-##### Produto
+#### Produto
 
 
-#### Solução Eletrônica
+## Solução Eletrônica :electric_plug:
 
-##### Gerenciamento
+#### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
-##### Produto
+#### Produto
 
 
-#### Solução Tecnológica
+## Solução Tecnológica :computer:
 
-##### Gerenciamento
+#### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-software)
 
-##### Projeto
+#### Projeto
 
-###### Escopo do Produto
+##### Escopo do Produto
 - [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-visao)
@@ -69,29 +67,30 @@
 
 - [:pencil: Sprints](https://github.com/PI2-Grupo-3/Documentacao/wiki/sprints)
 
-###### Gerencia do repositório
+##### Gerencia do repositório
+
 - [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/folha-estilo)
 
 - [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/branchs)
 
-##### Produto
+#### Produto
 
-###### Elicitação de requisitos
+##### Elicitação de requisitos
 - [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
 
 - [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
 
 - [:pencil: Protótipo](https://github.com/PI2-Grupo-3/Documentacao/wiki/prototipo)
 
-###### Priorização de requisitos
+##### Priorização de requisitos
 - [:pencil: MoSCoW](https://github.com/PI2-Grupo-3/Documentacao/wiki/moscow)
 
-###### Modelagem dos requisitos
+##### Modelagem dos requisitos
 - [:pencil: Backlog do Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/backlog)
 
 - [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
 
-###### Testes
+##### Testes
 - [:pencil: Testes de Usabilidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-usabilidade)
 
 - [:pencil: Testes Unitário](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-unitario)
