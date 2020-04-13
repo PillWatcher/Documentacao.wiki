@@ -1,6 +1,6 @@
 ﻿<h3 align="center">Documentação</h3>
 
-[![logo](https://uploaddeimagens.com.br/imagens/laC0ZtI](https://github.com/PI2-Grupo-3/Documentacao/wiki)
+![](https://uploaddeimagens.com.br/images/002/586/643/original/idosos.png?1586801759)
 
 
 #### Gerencia
