@@ -27,5 +27,5 @@
 - Diogo Pontes (Eng. Aeroespacial)
 - Luso Torres (Eng. Aeroespacial)
 
-#### Proposta:
+#### Descrição do Projeto:
 Desenvolvimento de dispositivo para auxílio de liberação e armazenamento de medicações destinados a idosos de casas de repouso, para que seja possível realizar o controle de receitas com os horários definidos, bem como possíveis alterações de adição ou retirada de medicamentos.
