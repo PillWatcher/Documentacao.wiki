@@ -17,7 +17,15 @@
 - Felipe Dias (Eng. de Software)
 - Gabriela Chaves (Eng. de Software)
 - Amanda Pires (Eng. de Software)
-
+- Sofia Consolmagno Fontes (Eng. Eletrônica)
+- Gabriel Genari Carmona (Eng. Eletrônica)
+- Tiago Pereira (Eng. Eletrônica)
+- Rebeka Passos Gomes (Eng. de Energia)
+- Luiza Carolina Caetano Gonçalves (Eng. de Energia)
+- Marcos Paulo Ribeiro Garcia (Eng. Automotiva)
+- Fabrício de Almeida Oliveira (Eng. Automotiva)
+- Diogo Pontes (Eng. Aeroespacial)
+- Luso Torres (Eng. Aeroespacial)
 
 #### Proposta:
 Desenvolvimento de dispositivo para auxílio de liberação e armazenamento de medicações destinados a idosos de casas de repouso, para que seja possível realizar o controle de receitas com os horários definidos, bem como possíveis alterações de adição ou retirada de medicamentos.
