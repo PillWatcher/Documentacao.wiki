@@ -78,7 +78,7 @@
 
 ##### Elicitação de requisitos
 
-- [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/rickpicture)
+- [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/richpicture)
 
 - [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
 
