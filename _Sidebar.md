@@ -19,7 +19,7 @@
 
 - [:pencil: Estrutura Analítica do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/eap)
 
-- [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/FluxosDeExecuçãoDosProcessosEnvolvidosNoDispositivo)
+- [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
 
 ## Solução Estrutural :bridge_at_night:
