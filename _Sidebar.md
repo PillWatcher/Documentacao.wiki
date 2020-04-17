@@ -59,6 +59,9 @@
 #### Projeto
 
 ##### Escopo do Produto
+
+- [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/rickpicture)
+
 - [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-visao)
