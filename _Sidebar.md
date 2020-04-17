@@ -60,8 +60,6 @@
 
 ##### Escopo do Produto
 
-- [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/rickpicture)
-
 - [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-visao)
@@ -79,6 +77,9 @@
 #### Produto
 
 ##### Elicitação de requisitos
+
+- [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/rickpicture)
+
 - [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
 
 - [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
