@@ -1,10 +1,8 @@
-# Cronograma Software Referente ao Mês de Maio
-
 <p align="center">
   <img src="./images/undraw_schedule_pnbk.svg" alt="Calendar Schedule" width="738">
 </p>
 
-
+## Cronograma Software Referente ao Mês de Maio
 |Ponto de Controle|Atividade|Deadline|
 |----|------|------|
 |Rich Picutre|Documentar método utilizado para elicitação inicial dos requisitos entre os membros do grupo |Mai 03, 2020|
