@@ -63,5 +63,5 @@ Alteração de Escopo| Mitigar | Optar por soluções que evitem o retrabalho do
 Priorização Errada | Previnir | Utilizar Técnica Moscow para priorização | 3 | 3| 9
 Problemas com ambiente de desenvolvimento | Mitigar | Dockerizar Ambiente | 3 | 4 | 8
 Desistência da Disciplina | Previnir | Descentralizar trabalho para que ocorra rotacionamento de conhecimento | 1 | 5 | 5
-Dificuldades da equipe com as novas tecnologias inseridas| Seleção de alunos experientes para aplicação de treinamento.| Realização de treinamento sobre tecnologias.| 4 | 5 | 20       
+Dificuldades da equipe com as novas tecnologias inseridas| Previnir| Realização de treinamento sobre tecnologias.| 4 | 5 | 20       
 Baixa produtividade dos integrantes do grupo| Mitigar|Gamificação do projeto para reintegração de membros desmotivados|3 |5 | 15
