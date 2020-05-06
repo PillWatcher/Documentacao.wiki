@@ -13,7 +13,7 @@
 
 - [:pencil: Plano de Gerenciamento de Custos](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos)
 
-- [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/riscos)
+- [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
 
 - [:pencil: Termo de Abertura do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/tap)
 
