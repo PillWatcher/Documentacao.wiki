@@ -27,7 +27,7 @@
 #### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
 #### Produto
 
@@ -56,7 +56,7 @@
 #### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-software)
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
 
 #### Projeto
 
