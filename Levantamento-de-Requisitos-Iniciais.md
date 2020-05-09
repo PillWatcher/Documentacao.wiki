@@ -1,4 +1,3 @@
-Levantamento de Requisitos Iniciais
 
 '#' | Descrição | Ator | Detalhamento
 ---|----------|-------|---------------
