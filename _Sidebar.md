@@ -82,6 +82,8 @@
 
 - [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/richpicture)
 
+- [:pencil: Levantamento de Requisitos Iniciais](https://github.com/PI2-Grupo-3/Documentacao/wiki/levantamento)
+
 - [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
 
 - [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
