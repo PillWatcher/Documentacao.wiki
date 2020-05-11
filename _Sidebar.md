@@ -76,6 +76,8 @@
 
 - [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/branchs)
 
+- [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%8C%B3-Gitflow)
+
 #### Produto
 
 ##### Elicitação de requisitos
