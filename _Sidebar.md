@@ -36,7 +36,7 @@
 #### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
 #### Produto
 
