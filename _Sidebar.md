@@ -72,7 +72,7 @@
 
 ##### Gerencia do repositório
 
-- [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/folha-estilo)
+- [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/Folha-de-Estilo)
 
 - [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/branchs)
 
