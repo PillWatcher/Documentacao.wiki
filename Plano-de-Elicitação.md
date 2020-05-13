@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/undraw_contract_uy56.svg" alt="Plano de Elicitação">
+  <img src="./images/undraw_job_offers_kw5d.svg" alt="Plano de Elicitação">
 </p>
 
 ## Plano de Elicitação de Requisitos
