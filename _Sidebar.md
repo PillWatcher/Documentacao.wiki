@@ -86,7 +86,7 @@
 
 - [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/richpicture)
 
-- [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/questionario)
+- [:pencil: Questionário](https://github.com/PI2-Grupo-3/Documentacao/wiki/Question%C3%A1rio-Para-Coleta-de-Requisitos-Iniciais)
 
 - [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
 
