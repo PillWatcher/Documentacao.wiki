@@ -14,7 +14,7 @@
 #### Alunos:
 
 - Kamilla Costa (Eng. de Software)
-- Felipe Dias (Eng. de Software)
+- Filipe Dias (Eng. de Software)
 - Gabriela Chaves (Eng. de Software)
 - Amanda Pires (Eng. de Software)
 - Sofia Consolmagno Fontes (Eng. Eletrônica)
