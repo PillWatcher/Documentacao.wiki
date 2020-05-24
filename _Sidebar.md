@@ -11,6 +11,8 @@
 
 - [:pencil: Plano de Comunicação](https://github.com/PI2-Grupo-3/Documentacao/wiki/plano-comunicacao)
 
+- [:pencil: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
+
 - [:pencil: Plano de Gerenciamento de Custos](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos)
 
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
@@ -97,11 +99,9 @@
 - [:pencil: Levantamento de Requisitos Iniciais](https://github.com/PI2-Grupo-3/Documentacao/wiki/Levantamento-de-Requisitos-Iniciais)
 
 ##### Priorização de requisitos
-- [:pencil: MoSCoW](https://github.com/PI2-Grupo-3/Documentacao/wiki/moscow)
-
-##### Modelagem dos requisitos
 - [:pencil: Backlog do Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/backlog)
 
+##### Modelagem dos requisitos
 - [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
 
 ##### Testes
