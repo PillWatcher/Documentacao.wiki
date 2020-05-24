@@ -11,6 +11,8 @@
 
 - [:pencil: Plano de Comunicação](https://github.com/PI2-Grupo-3/Documentacao/wiki/plano-comunicacao)
 
+- [:pencil: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
+
 - [:pencil: Plano de Gerenciamento de Custos](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos)
 
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
