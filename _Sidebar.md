@@ -66,7 +66,7 @@
 
 - [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
 
-- [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-visao)
+- [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/Documento-de-Visao)
 
 - [:pencil: Documento de Arquitetura](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-arquitetura)
 
