@@ -22,4 +22,27 @@ Tendo em vista a grande quantidade de pacientes que um enfermeiro atende, o cont
 Atualmente grande parte do tempo de um enfermeiro é tomado para monitorar e atualizar a lista de medicamentos do local em que trabalha. Tal atividade é realizada de forma manual, o que afeta tanto o profissional, tanto quanto os seus pacientes. Por um lado, o enfermeiro demora na entrega de um relatório preciso, do outro, o paciente pode receber a medicação errada. A solução do problema consiste na automatação do serviço de entrega de remédios, dosagem e afins; com base em dados cadastrados previamente, tornando assim, possível que o processo de medicação seja feito de forma mais precisa e com um custo de tempo menor comparado ao modelo atual.
 
 ## 2.3. Instrução de Posição do Produto
-Para um enfermeiro, o trabalho de atualizar é um tempo gasto a ser relatado. A MindsY é um software que além de gerar dados estatísticos como, por exemplo, Média Ponderada, Pontuação final, Tabelas e Gŕaficos, tem o objetivo de facilitar o diagnóstico do neuropsicólogo. Primeiro o(a) psicólogo(a) levantará dados do paciente através de testes e, posteriormente, conseguirá gerar relatórios com dados comparativos auxiliares, a fim de tornar o diagnóstico mais preciso.
+Para um enfermeiro, o trabalho de separar remédios é um tempo gasto a ser relatado. O _Dispenser_ é uma solução tecnológica que além de facilitar a entrega dos remédios, também tem o objetivo de lembrar para o enfermeiro a hora e a quantidade exata que cada um de seus pacientes deve tomar seus remédios. Primeiro o(a) enfermeiro(a) levantará dados do paciente e, posteriormente, conseguirá gerar relatórios e lembretes(alarmes) para uso dos medicamentos.
+
+# 3. Descrição das Partes Interessadas
+* Cliente: Lares de Idosos
+* Usuários: Enfermeiros
+* Equipe: Graduandos em Engenharia de Software, Energia, Automotiva, Eletrônica e Aeroespacial pela Universidade de Brasília, no Campus Gama, discentes das disciplinas de Produto Integrador 2.
+
+## 3.1 Perfil do Usuário
+Os usuários serão enfermeiros interessados em automatizar o processo de medicação de seus pacientes.
+
+## 3.2 Alternativas e Concorrência
+
+# 4. Visão geral do Produto
+## 4.1 Perspectiva do Produto
+O _Dispenser_ oferecerá de forma automatizada e eficiente a medicação de pacientes por meio de lembretes e dispersão automática de remédios Com isso, espera-se uma redução no tempo utilizado para a medicação e, consequentemente, mais tempo para atender outros pacientes.
+
+## 4.2 Resumo das Capacidades
+
+## 4.3 Licenciamento e Instalação
+O _Dispenser_ utiliza da licença MIT disponível [aqui](https://opensource.org/licenses/MIT). Para instalar o software do _Dispenser_ no seu computador siga os passos abaixo:
+
+Clone o repositório do [_Dispenser_]()
+Siga as orientações do CONTRIBUTTING.MD
+Mais informações disponíveis no README.MD do projeto
