@@ -1,0 +1,16 @@
+
+'#' | Descrição | Ator | Detalhamento|Priorização
+---|----------|-------|---------------|--------------
+1 | Cadastrar Enfermeiro | Administrador | Cadastrar enfermeiro que possui vinculo com a clinica (Dados pessoais) e que estara vinculado a pelo menos 1 idoso
+2 | Cadastrar Idoso | Administrador | Cadastrar Idoso (Dados Pessoais + Pulseiro com QR code + restrições ou observações existentes)
+3 | Cadastrar Receita | Administrador | Cadastrar receituário médico sempre que houver alterações (Horário e Medicações) será controlada por meio de vigência e estará vinculada ao idoso
+4 | Cadastrar Medicação | Administrador | Cadastrar medicação (Dados e quantidades) estará vinculada à receita
+5 | Gerar Ficha de acompanhamento do Idoso | Sistema | Cada Idoso estará vinculado a uma ficha de acompanhamento que será composta por observações realizadas pelo enfermeiro acompanhante do idoso e realizara a descrição de atividades relacionadas a medicação.
+6 | Notificar Enfermeiro | Maquina/Sistema | Enviar Notificação para enfermeiro sobre medicação disponível para entrega ao idoso, caso o idoso possua alguma restrição o enfermeiro será informado no momento da notificação.
+7 | Realizar Leitura de QR code | Sistema | Validar entrega de medicamento por meio do vinculamento do QR code da embalagem da medicação que ao sistema realizar a leitura abrirá a ficha do paciente permitindo que o mesmo adicione alguma observação caso exista e para que seja possivel fechar a notificação o enfermeiro deve finalizar realizando a leitura do QR code presente na pulseira do idoso
+8 | Cadastrar Familiar | Familiar | Cadastrar familiar para que seja possivel acompanhar o andamento do idoso na casa (Dados Pessoais) Estará vinculado a um ou mais idosos
+9 | Notificar Familiar sobre entrega de medição diária | Sistema | Notificar Familiar sempre que ocorrer o horario da medicação, bem como se ela foi ou não entregue ao idoso e se ocorreu alguma observação 
+10 | Notificar Famliar sobre Medicação | Sistema | Realizar verificação diária (Realizar cálculo) para que seja possivel notificar o familiar quando a medicação estiver se esgotando com antecedência para que não afete a dosagem diária do idoso
+11 | Emitir Relatórios Diários, Semanais e Mensais | Sistema | Gerar relatórios Diários, Semanais e Mensais para que seja possivel ser solicitado pelo familiar na aba de acompanhamento
+12 | Emitir requisição de Medicação | Sistema | Emitir em tempo real as requisições para liberação de medicação de acordo com horários e dosagem do idoso vinculado a um enfermeiro
+12 | Receber requisições de liberação da medicação | Máquina | Receber notificação e liberar embalagem com QR code contendo a medicação requisitada
