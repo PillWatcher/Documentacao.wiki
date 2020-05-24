@@ -99,11 +99,9 @@
 - [:pencil: Levantamento de Requisitos Iniciais](https://github.com/PI2-Grupo-3/Documentacao/wiki/Levantamento-de-Requisitos-Iniciais)
 
 ##### Priorização de requisitos
-- [:pencil: MoSCoW](https://github.com/PI2-Grupo-3/Documentacao/wiki/moscow)
-
-##### Modelagem dos requisitos
 - [:pencil: Backlog do Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/backlog)
 
+##### Modelagem dos requisitos
 - [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
 
 ##### Testes
