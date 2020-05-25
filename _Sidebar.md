@@ -101,6 +101,12 @@
 ##### Priorização de requisitos
 - [:pencil: Backlog do Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/backlog)
 
+##### Identidade Visual
+
+- [:pencil: Paleta de Cores](./Paleta_de_cores)
+
+- [:pencil: Logomarca](https://github.com/PI2-Grupo-3/Documentacao/wiki/Logomarca)
+
 ##### Modelagem dos requisitos
 - [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
 
