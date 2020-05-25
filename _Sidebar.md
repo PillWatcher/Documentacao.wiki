@@ -7,7 +7,7 @@
 
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
 
-- [:pencil: Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/metodologia)
+- [:pencil: Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/Metodologia)
 
 - [:pencil: Plano de Comunicação](./Plano-de-Comunicação)
 
