@@ -9,6 +9,4 @@ A EAP, do inglês Work Breakdown Structure (WBS), é a subdivisão hierárquica 
 
 Abaixo tem a imagem do EAP do projeto corrente:
 
-<p align="center">
-  <img src="./images/eap.jpg" alt="EAP">
-</p>
+[![GitHub Logo](./images/eap.jpg)](./images/eap.jpg)
