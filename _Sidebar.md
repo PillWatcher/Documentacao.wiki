@@ -19,7 +19,7 @@
 
 - [:pencil: Termo de Abertura do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/tap)
 
-- [:pencil: Estrutura Analítica do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/eap)
+- [:pencil: Estrutura Analítica do Projeto](./EAP)
 
 - [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
