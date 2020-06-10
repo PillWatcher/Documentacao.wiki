@@ -1,8 +1,3 @@
-# Histórico de Versão
-Data| Versão| Modificação| Autor
---|--|--|--
-24/05/2020|0.1| Adicionando versão inicial do Documento| Amanda Pires
-
 <p align="center">
   <img src="./images/undraw_friends_online_klj6.svg" alt="Plano de Elicitação" width="400">
 </p>
