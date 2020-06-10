@@ -1,8 +1,3 @@
-# Histórico de Versão
-Data| Versão| Modificação| Autor
---|--|--|--
-15/05/2020|0.1| Adicionando versão inicial do Documento| Amanda Pires
-
 <p align="center">
   <img src="./images/undraw_job_offers_kw5d.svg" alt="Plano de Elicitação" width="400">
 </p>
