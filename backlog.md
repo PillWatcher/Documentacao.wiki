@@ -1,3 +1,18 @@
+### Priorização Backlog
+ 
+A priorização do dos requisitos foi realizado por meio da aplicação do método MoSCoW. Este método é uma técnica que tem por objetivo encontrar um entendimento em comum entre as partes interessadas sobre a importância que elas atribuem a cada requisito.
+
+- Must Have (Tenho que fazer): São itens essenciais para o projeto.
+
+- Should Have (Devo fazer): São itens críticos para o projeto.
+
+- Could Have (Poderia fazer): São itens desejáveis para o projeto.
+
+- Would Have (Não vou fazer): São itens que podem ser incluídos no projeto.
+
+
+#### A versão inicial do backlog, levantada por meio de técnicas de elicitação encontra-se abaixo:
+
 
 '#' | Descrição | Ator | Detalhamento|Priorização
 ---|----------|-------|---------------|--------------
