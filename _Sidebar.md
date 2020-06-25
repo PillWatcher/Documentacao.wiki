@@ -68,7 +68,7 @@
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/Documento-de-Visao)
 
-- [:pencil: Documento de Arquitetura](https://github.com/PI2-Grupo-3/Documentacao/wiki/doc-arquitetura)
+- [:pencil: Documento de Arquitetura](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%91%B7-Documento-de-Arquitetura)
 
 - [:pencil: Sprints](https://github.com/PI2-Grupo-3/Documentacao/wiki/sprints)
 
