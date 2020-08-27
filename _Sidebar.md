@@ -41,7 +41,7 @@
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
 #### Produto
-
+- [:pencil: Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/product)
 
 ## Solução Eletrônica :electric_plug:
 
