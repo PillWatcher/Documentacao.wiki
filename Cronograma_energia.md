@@ -3,19 +3,24 @@
 </p>
 
 ## Cronograma Energia Referente ao PC1
-|Ponto de Controle|Atividade|Deadline|Responsável|
+|Ponto de Controle 1|Atividade|Deadline|Responsável|
 |----|------|------|------|
-|Definir Cronograma|Listar atividades que serão realizadas ao longo do mês de maio|Mai 04, 2020|Responsável|
-|Requisitos Específicos|Definir os requisitos aplicáveis ​​ao sistema energético da solução |Mai 7, 2020|nome|
-|Lista É/Não É|Listar com base nos requisitos específicos|Mai 10, 2020|nome|
-|Premissas e Restrições|Levantar restrições e premissas|Mai 13, 2020|nome|
-|Estrutura Analítica de Projeto (EAP)|Definir o que é esperado para o subsistema de energia para elaborar a EAP|Mai 17, 2020|nome|
-|Plano de gerenciamento de Recursos Humanos|Contribuir para a decisão dos papéis e responsabilidades dos membros do grupo|Mai 17, 2020|nome|
-|Motor de passo|Dimensionar de forma a suprir o torque requerido pelo movimento dos compartimentos e definir os meios de engrenagem montados no eixo de acionamento para engatar e girar os meios de recipiente.|Mai 20, 2020|nome|
-|Driver do motor de passo|Determinar o design do contrador do motor de acordo com as especificações elétricas dimensionadas para o motor|Mai 21, 2020|nome|
-|Dimensionamento da fonte de alimentação|Dimensionar de forma que atenda as informaões de tensão e corrente requeridas para o subsistema de eletrônica e motor|Mai 22, 2020|nome|
-|Dimensionamento da bateria|Dimensionar de forma a suprir a demanda energética emergencial|Mai 25, 2020|nome|
-|Custos Preliminares|Definir os custos preliminares|Mai 27, 2020|nome|
-|Planejamento de riscos|Levantar os riscos e realizar uma análise quantitativa|Mai 28, 2020|nome|
-|Revisão da Documentação|Revisar documentação desenvolvida até o momento e aplicar correções caso necessário|Mai 31, 2020|nome|
+|Definir Requisitos Específicos|Definir os requisitos aplicáveis ​​ao sistema energético da solução |Set 05, 2020|Todos|
+|TAP|Desenvolver TAP|Set 05, 2020|Todos|
+|TAP|Definir o que é esperado para o subsistema de energia para elaborar a EAP |Set 05, 2020|Todos|
+|Plano de Gerenciamento De Riscos|Levantar os riscos do projeto |Set 05, 2020|Todos|
+|Lista É/Não É|Contribuir para Relatório 1|Set 05, 2020|Todos|
+|Custos Preliminares|Definir os custos preliminares|Set 10, 2020|Todos|
+|Escopo|Definir escopo do projeto|Set 11, 2020|Todos|
+|Revisão da Documentação|Revisar documentação desenvolvida até o momento e aplicar correções caso necessário|Set 15, 2020|Todos|
+
+## Cronograma Energia - Referente ao PC2
+|Ponto de Controle 2 |Atividade|Deadline|Responsável|
+|----|------|------|------|
+|Motor de passo|Dimensionar de forma a suprir o torque requerido pelo movimento dos compartimentos e definir os meios de engrenagem montados no eixo de acionamento para engatar e girar os meios de recipiente.| -, 2020|nome|
+|Driver do motor de passo|Determinar o design do contrador do motor de acordo com as especificações elétricas dimensionadas para o motor|-, 2020|nome|
+|Dimensionamento da fonte de alimentação|Dimensionar de forma que atenda as informações de tensão e corrente requeridas para o subsistema de eletrônica e motor|-, 2020|nome|
+|Dimensionamento da bateria|Dimensionar de forma a suprir a demanda energética emergencial|-, 2020|nome|
+
+
 
