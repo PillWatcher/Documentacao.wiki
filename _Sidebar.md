@@ -41,6 +41,8 @@
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
+- [:pencil: Plano de Gerenciamento de Risco](https://github.com/PillWatcher/Documentacao/wiki/Gerenciamento_risco_energia)
+
 #### Requisito
 
 - [:pencil: Requisitos Iniciais](https://github.com/PillWatcher/Documentacao/wiki/Requisitos-Iniciais-Energia)
