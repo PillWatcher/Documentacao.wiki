@@ -32,7 +32,7 @@
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
 #### Produto
-- [:pencil: Fluxograma] (https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
+- [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
 ## Solução Energética :bulb:
 
