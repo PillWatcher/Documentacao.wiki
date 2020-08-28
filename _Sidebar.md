@@ -37,7 +37,7 @@
 ## Solução Energética :bulb:
 
 #### Gerenciamento
-- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
+- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/1-Reuniao)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
