@@ -47,7 +47,7 @@
 
 - [:pencil: Requisitos Iniciais](https://github.com/PillWatcher/Documentacao/wiki/Requisitos-Iniciais-Energia)
 
-#### Produto
+#### Contribuição TAP/EAP
 - [:pencil: Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/product)
 
 ## Solução Eletrônica :electric_plug:
