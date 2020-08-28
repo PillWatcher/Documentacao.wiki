@@ -1,3 +1,3 @@
 O seguinte fluxograma compreende as funcionalidades mecânicas de nosso produto.
 
-![](https://ibb.co/0h8fWv9)
+![image](https://ibb.co/0h8fWv9)
