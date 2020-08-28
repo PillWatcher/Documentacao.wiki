@@ -43,12 +43,15 @@
 
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PillWatcher/Documentacao/wiki/Gerenciamento_risco_energia)
 
-#### Requisito
+#### Projeto
 
 - [:pencil: Requisitos Iniciais](https://github.com/PillWatcher/Documentacao/wiki/Requisitos-Iniciais-Energia)
 
-#### Contribuição TAP/EAP
-- [:pencil: Produto](https://github.com/PI2-Grupo-3/Documentacao/wiki/product)
+- [:pencil: Escopo: Solução Energia](https://github.com/PillWatcher/Documentacao/wiki/escopo_energia)
+
+- [:pencil: TAP, EAP e Lista É/ Não É](https://github.com/PI2-Grupo-3/Documentacao/wiki/product)
+
+- [:pencil: Custos preliminares](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos_energia)
 
 ## Solução Eletrônica :electric_plug:
 
