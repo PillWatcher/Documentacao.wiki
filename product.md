@@ -6,6 +6,6 @@ Quanto à solução energética, temos que o TAP aborda as seguintes questões:
 
 ## EAP (Estrutura analítica do projeto)
 
-Foi utilizada a seguinte estratéga para o subprojeto alimentação para montar o EAP do projeto corrente:
+Foi utilizada a seguinte estratégia para o subprojeto alimentação para montar o EAP do projeto corrente:
 
 [![](./images/EAP_ENERGIA.png)](./images/EAP_ENERGIA.png)
