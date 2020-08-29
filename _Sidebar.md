@@ -62,7 +62,7 @@
 
 #### Produto
 
-- [:pencil: Ponto de Controle 1](https://github.com/PI2-Grupo-3/Documentacao/wiki/PC1)
+- [:pencil: Fluxograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
 
 
 ## Solução Tecnológica :computer:
