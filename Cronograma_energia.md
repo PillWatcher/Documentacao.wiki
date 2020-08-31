@@ -12,7 +12,7 @@
 |Lista É/Não É|Contribuir para Relatório 1|Set 05, 2020|Todos|
 |Custos Preliminares|Definir os custos preliminares|Set 10, 2020|Todos|
 |Escopo|Definir escopo do projeto|Set 11, 2020|Todos|
-|Revisão da Documentação|Revisar documentação desenvolvida até o momento e aplicar correções caso necessário|Set 15, 2020|Todos|
+|Revisão da Documentação|Revisar documentação desenvolvida até o momento e aplicar correções caso necessário|Set 13, 2020|Todos|
 
 ## Cronograma Energia - Referente ao PC2
 |Ponto de Controle 2 |Atividade|Deadline|Responsável|
