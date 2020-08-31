@@ -22,5 +22,19 @@
 |Dimensionamento da fonte de alimentação|Dimensionar de forma que atenda as informações de tensão e corrente requeridas para o subsistema de eletrônica e motor|-, 2020|nome|
 |Dimensionamento da bateria|Dimensionar de forma a suprir a demanda energética emergencial|-, 2020|nome|
 
+## Cronograma Energia - Referente ao PC3
+|Ponto de Controle 3 |Atividade|Deadline|Responsável|
+|----|------|------|------|
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
 
+## Cronograma Energia - Referente ao PC4
+|Ponto de Controle 4 |Atividade|Deadline|Responsável|
+|----|------|------|------|
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
+|     |     | -, 2020|   nome   |
 
