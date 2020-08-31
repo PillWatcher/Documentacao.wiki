@@ -59,7 +59,8 @@ Muito Alto | 21 a 25
 **Riscos** | **Ação** | **Ação Reativa** | **Probabilidade** | **Impacto** | **Prioridades**
 -----------|-----------------|---------------|---------------|----------|---------
 Falha ou perda de desempenho do motor | Prevenir | Realizar o diagnóstico de falha | 2 | 5 | 10
-Falta de energia elétrica na fonte principal| Prevenir – Certificar que a fonte de alimentação secundária está funcionando | Verificar a tomada em que o aparelho está ligado/ Verificar sistema de proteção do circuito/ Entrar em contato com a concessionária de energia| 3 | 5 | 15
-Falha ou perda de desempenho da bateria | Prevenir | Substituição do componente | 2 | 4| 8
-Bateria descarregar antes do retorno da fonte principal| Mitigar | Entrega dos medicamentos manualmente | 2 | 5 | 10
-Baixa qualidade na tensão | Mitigar | Entrar em contato com a concessionária de energia | 1 | 2 | 2
+Mau funcionamento da fonte principal de alimentação| Prevenir – Certificar que a fonte de alimentação secundária está funcionando | Verificar a tomada em que o aparelho está ligado/ Verificar sistema de proteção do circuito| 1 | 5 | 5
+Ocorrência de curto-circuito | Prevenir | Realizar supervisão do sistema de proteção | 2 | 5| 10
+Falha ou perda de desempenho da bateria | Prevenir | Realizar diagnóstico de falhas e rotinas de testes | 2 | 4| 8
+Conflito de atividades| Prevenir | Administrar o tempo para cada etapa e organizar o planejamento | 4 | 4 | 16
+Retrabalho| Prevenir| Otimizar atividades| 3 | 3 | 9
