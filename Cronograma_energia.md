@@ -18,7 +18,7 @@
 |Ponto de Controle 2 |Atividade|Deadline|Responsável|
 |----|------|------|------|
 |Motor de passo|Dimensionar de forma a suprir o torque requerido pelo movimento dos compartimentos e definir os meios de engrenagem montados no eixo de acionamento para engatar e girar os meios de recipiente.| -, 2020|nome|
-|Driver do motor de passo|Determinar o design do contrador do motor de acordo com as especificações elétricas dimensionadas para o motor|-, 2020|nome|
+|Programação do motor de passo|Determinar o design do controlador do motor de acordo com as especificações elétricas dimensionadas para o motor|-, 2020|nome|
 |Dimensionamento da fonte de alimentação|Dimensionar de forma que atenda as informações de tensão e corrente requeridas para o subsistema de eletrônica e motor|-, 2020|nome|
 |Dimensionamento da bateria|Dimensionar de forma a suprir a demanda energética emergencial|-, 2020|nome|
 
