@@ -3,3 +3,5 @@
 [02 - Reunião 10/04/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-10-04-2020)
 
 [03 - Reunião Eletrônica e Energia 26/08/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-26-08-2020)
+
+[04 - Reunião Eletrônica, Energia e Estruturas 01/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-01-09-2020)
