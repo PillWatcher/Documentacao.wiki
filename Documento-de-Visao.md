@@ -33,6 +33,9 @@ Para um enfermeiro, o trabalho de separar remédios é um tempo gasto a ser rela
 Os usuários serão enfermeiros interessados em automatizar o processo de medicação de seus pacientes.
 
 ## 3.2 Alternativas e Concorrência
+O produto PillWatcher entra no conceito de business to business, pois a maioria dos disribuidores de remédio entram como um business to consumer, onde não atendem mais de um paciente ou usuário, exemplos disso são: Alertmed Dispensador Automatico De Medicamento ou DAP101-OP.
+
+Logo a PillWatcher está inserida no contexto de lar de idosos, centros clínicos, e traz justamente a alternativa de gerenciar os medicamentos de uma grande quantidade de pacientes de forma automatizada, trazendo rastreabilidade e garantindo que o usuário tome a quantidade certa e o remédio correto, sem erro humano.
 
 # 4. Visão geral do Produto
 ## 4.1 Perspectiva do Produto
