@@ -7,3 +7,5 @@
 [04 - Reunião Eletrônica, Energia e Estruturas 01/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-01-09-2020)
 
 [05 - Reunião Geral 02/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-02-09-2020)
+
+[06 - Reunião Geral 07/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-07-09-2020)
