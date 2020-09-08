@@ -12,3 +12,8 @@ Existem, basicamente, quatro estratégias para montar a EAP:
 Foi utilizada a estratéga por subprojetos para montar o EAP do projeto corrente:
 
 [![GitHub Logo](./images/eap.jpg)](./images/eap.jpg)
+
+
+Na segunda versão da EAP foi utilizada a estratégia híbrida: por entregas e por subprojeto.
+
+[![](./images/EAP_1.png)](./images/EAP_1.png)
