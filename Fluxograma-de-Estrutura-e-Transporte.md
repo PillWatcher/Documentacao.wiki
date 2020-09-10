@@ -1,3 +1,3 @@
 O seguinte fluxograma compreende as funcionalidades mecânicas de nosso produto.
 
-![Projeto 1 (2)](https://user-images.githubusercontent.com/63476039/92008482-9e117480-ed1d-11ea-8837-028947af214e.jpeg)
+![Fluxograma_v2](https://user-images.githubusercontent.com/63476039/92675559-0fd95780-f2f6-11ea-8588-a0b0f8adb1a2.jpg)
