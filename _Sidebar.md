@@ -2,6 +2,9 @@
 
 ![](./images/icone.png)
 
+## Produto
+
+- [:pencil: Entrevista](https://github.com/PillWatcher/Documentacao/wiki/Entrevista)
 
 ## Gerencia
 
@@ -32,7 +35,6 @@
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
 #### Produto
-- [:pencil: Entrevista](https://github.com/PillWatcher/Documentacao/wiki/Entrevista)
 
 - [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
