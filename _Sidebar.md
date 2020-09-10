@@ -32,6 +32,7 @@
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
 #### Produto
+- [:pencil: Entrevista](https://github.com/PillWatcher/Documentacao/wiki/Entrevista)
 
 - [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
@@ -45,9 +46,6 @@
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PillWatcher/Documentacao/wiki/Gerenciamento_risco_energia)
 
 #### Projeto
-
-
-- [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/entrevista)
 
 - [:pencil: Requisitos Iniciais](https://github.com/PillWatcher/Documentacao/wiki/Requisitos-Iniciais-Energia)
 
