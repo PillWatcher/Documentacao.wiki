@@ -11,3 +11,5 @@
 [06 - Reunião Geral 07/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-07-09-2020)
 
 [07 - Reunião Energia e Estruturas 10/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-10-09-2020)
+
+[08 - Reunião Geral 14/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-14-09-2020)
