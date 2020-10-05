@@ -17,6 +17,7 @@
 - Filipe Dias (Eng. de Software)
 - Gabriela Chaves (Eng. de Software)
 - Amanda Pires (Eng. de Software)
+- Geovanne Santos Saraiva(Eng. Software)
 - Sofia Consolmagno Fontes (Eng. Eletrônica)
 - Gabriel Genari Carmona (Eng. Eletrônica)
 - Tiago Pereira (Eng. Eletrônica)
