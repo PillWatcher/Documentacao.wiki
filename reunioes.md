@@ -17,3 +17,5 @@
 [09 - Reunião Geral 21/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-21-09-2020)
 
 [10 - Reunião Geral 28/09/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-28-09-2020)
+
+[11 - Reunião Geral 05/10/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-11-10-2020)
