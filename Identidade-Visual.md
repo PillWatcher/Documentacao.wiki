@@ -1,4 +1,4 @@
-## Identidade Visual
+
 
 **Identidade visual** é o conjunto de elementos formais que representa visualmente, e de forma sistematizada, um nome, ideia, produto, empresa, instituição ou serviço. Esse conjunto de elementos costuma ter como base o logotipo, um símbolo visual que se complementa nos códigos de cores, das tipografias, nos grafismos, em personagens, nas personalidades e outros componentes que reforçam o conceito a ser comunicado através dessa imagem como o Slogan ou Tag lines, que cumprem este papel. Resumidamente a Identidade Visual é a imagem ampliada da marca.
 
