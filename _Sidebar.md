@@ -32,7 +32,7 @@
 #### Gerenciamento
 - [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-estruturas)
+- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-estruturas)
 
 #### Produto
 
