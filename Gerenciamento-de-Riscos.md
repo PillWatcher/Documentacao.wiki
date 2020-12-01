@@ -18,7 +18,7 @@ Muito Baixa| 1
 Baixa| 2
 Média| 3
 Alta | 4
-Muito ALta | 5
+Muito Alta | 5
 
 
 ### Impacto 
