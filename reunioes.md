@@ -26,4 +26,4 @@
 
 [14 - Reunião dos Diretores 23/10/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-23-10-2020)
 
-[15 - Reunião dos Diretores 02/10/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-02-11-2020)
+[15 - Reunião dos Diretores 02/11/2020](https://github.com/PI2-Grupo-3/Documentacao/wiki/Reuni%C3%A3o-02-11-2020)
