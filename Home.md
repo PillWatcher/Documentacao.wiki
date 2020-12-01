@@ -25,7 +25,6 @@
 - Luiza Carolina Caetano Gonçalves (Eng. de Energia)
 - Marcos Paulo Ribeiro Garcia (Eng. Automotiva)
 - Fabrício de Almeida Oliveira (Eng. Automotiva)
-- Diogo Pontes (Eng. Aeroespacial)
 - Luso Torres (Eng. Aeroespacial)
 
 #### Descrição do Projeto:
