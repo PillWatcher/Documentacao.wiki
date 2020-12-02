@@ -30,6 +30,8 @@
 
 - [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
+- [:pencil: Manual de Montagem] (https://github.com/PillWatcher/Documentacao/wiki/Manual-do-Usu%C3%A1rio)
+
 
 ## Solução Estrutural :bridge_at_night:
 
