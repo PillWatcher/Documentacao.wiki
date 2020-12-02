@@ -40,6 +40,8 @@
 
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PillWatcher/Documentacao/wiki/Gerenciamento-de-Riscos)
 
+- [:pencil: Desenhos Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos)
+
 #### Produto
 
 - [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
