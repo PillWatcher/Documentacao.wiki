@@ -89,8 +89,6 @@
 
 - [:pencil: Documento de Arquitetura](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%91%B7-Documento-de-Arquitetura)
 
-- [:pencil: Sprints](https://github.com/PI2-Grupo-3/Documentacao/wiki/sprints)
-
 ##### Gerencia do repositório
 
 - [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/Folha-de-Estilo)
