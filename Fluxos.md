@@ -1,4 +1,4 @@
-## Fluxos De Execução Dos Processos Envolvidos No Dispositivo
+## Fluxos de Execução dos Processos Envolvidos no Dispositivo
 
 O fluxograma abaixo exemplifica o funcionamento em alto-nível da máquina.
 
