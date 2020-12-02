@@ -1,1 +1,0 @@
-[Manual_de_Montagem.pdf](https://github.com/PillWatcher/Documentacao/files/5626489/Manual_de_Montagem.pdf)
