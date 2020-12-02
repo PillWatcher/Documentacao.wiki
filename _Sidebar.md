@@ -42,6 +42,8 @@
 
 - [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
+- [:pencil: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
+
 ## Solução Energética :bulb:
 
 #### Gerenciamento
