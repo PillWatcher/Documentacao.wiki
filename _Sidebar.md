@@ -8,7 +8,7 @@
 
 - [:movie_camera: Vídeo de Apresentação do Produto](https://youtu.be/a__ncER-V8Q)
 
-- [:movie_camera: Vídeo da seleção da medicação](https://youtu.be/2ojBEQURJg0)
+- [:movie_camera: Vídeo da Seleção da Medicação](https://youtu.be/2ojBEQURJg0)
 
 - [:video_camera: Entrevista](https://github.com/PillWatcher/Documentacao/wiki/Entrevista)
 
