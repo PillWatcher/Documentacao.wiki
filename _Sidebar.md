@@ -14,7 +14,7 @@
 
 ## Gerencia
 
-- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
+- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
 
 - [:pencil: Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/Metodologia)
 
@@ -38,7 +38,7 @@
 ## Solução Estrutural :bridge_at_night:
 
 #### Gerenciamento
-- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
+- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-de-estruturas)
 
@@ -55,7 +55,7 @@
 ## Solução Energética :bulb:
 
 #### Gerenciamento
-- [:pencil: Reuniões](https://github.com/PillWatcher/Documentacao/wiki/%F0%9F%93%9D-Reuni%C3%B5es-Energia)
+- [:clipboard: Reuniões](https://github.com/PillWatcher/Documentacao/wiki/%F0%9F%93%9D-Reuni%C3%B5es-Energia)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
@@ -74,7 +74,7 @@
 ## Solução Eletrônica :electric_plug:
 
 #### Gerenciamento
-- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
+- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
@@ -88,7 +88,7 @@
 ## Solução Tecnológica :computer:
 
 #### Gerenciamento
-- [:pencil: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
+- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
 
