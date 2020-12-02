@@ -129,7 +129,7 @@
 
 ##### Identidade Visual
 
-- [:pencil: Paleta de Cores](https://github.com/PillWatcher/Documentacao/wiki/Identidade-Visual)
+- [:rainbow: Paleta de Cores](https://github.com/PillWatcher/Documentacao/wiki/Identidade-Visual)
 
 - [:pencil: Logomarca](https://github.com/PI2-Grupo-3/Documentacao/wiki/Logomarca)
 
