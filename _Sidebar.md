@@ -118,7 +118,7 @@
 
 ##### Identidade Visual
 
-- [:pencil: Paleta de Cores](./Paleta_de_cores)
+- [:pencil: Paleta de Cores](https://github.com/PillWatcher/Documentacao/wiki/Identidade-Visual)
 
 - [:pencil: Logomarca](https://github.com/PI2-Grupo-3/Documentacao/wiki/Logomarca)
 
