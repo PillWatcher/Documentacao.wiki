@@ -6,3 +6,9 @@
 
 ![pc2 2](https://user-images.githubusercontent.com/63476061/100811994-c2631700-341a-11eb-8c2e-79aad12f6601.png)
 
+![pc3 1](https://user-images.githubusercontent.com/63476061/100812050-df97e580-341a-11eb-8405-c7864b9fbecb.png)
+
+![pc3 2](https://user-images.githubusercontent.com/63476061/100812074-eaeb1100-341a-11eb-8d45-b06981e54625.png)
+
+![pc3 3](https://user-images.githubusercontent.com/63476061/100812098-f5a5a600-341a-11eb-8130-fc2581ea28d1.png)
+
