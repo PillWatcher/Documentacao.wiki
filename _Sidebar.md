@@ -74,7 +74,7 @@
 
 - [:pencil: Fluxograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
 
-- [:pencil: Telas do Display](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-display)
+- [:camera: Telas do Display](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-display)
 
 
 ## Solução Tecnológica :computer:
