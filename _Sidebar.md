@@ -124,8 +124,3 @@
 
 ##### Modelagem dos requisitos
 - [:pencil: História de Usuário](https://github.com/PI2-Grupo-3/Documentacao/wiki/historia-usuario)
-
-##### Testes
-- [:pencil: Testes de Usabilidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-usabilidade)
-
-- [:pencil: Testes Unitário](https://github.com/PI2-Grupo-3/Documentacao/wiki/teste-unitario)
