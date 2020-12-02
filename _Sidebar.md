@@ -51,7 +51,7 @@
 
 - [:pencil: Desenhos Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos)
 
-- [:pencil: Fluxograma](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
+- [:pencil: Fluxograma mecânico](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
 - [:camera: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
 
