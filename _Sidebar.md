@@ -32,6 +32,8 @@
 
 - [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
+- [:pencil: Roadmap](https://github.com/PillWatcher/Documentacao/wiki/Roadmap-do-Projeto)
+
 - [:pencil: Manual de Montagem](https://github.com/PillWatcher/Documentacao/wiki/Manual-de-Montagem)
 
 
@@ -96,7 +98,7 @@
 
 ##### Escopo do Produto
 
-- [:pencil: Roadmap](https://github.com/PillWatcher/Documentacao/wiki/Roadmap-do-Projeto)
+
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/Documento-de-Visao)
 
