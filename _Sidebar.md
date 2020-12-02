@@ -32,7 +32,7 @@
 
 - [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
-- [:pencil: Roadmap](https://github.com/PillWatcher/Documentacao/wiki/Roadmap-do-Projeto)
+- [:pencil: Roadmap de Projeto](https://github.com/PillWatcher/Documentacao/files/5626675/Roadmap.de.Projeto.pdf)
 
 - [:pencil: Manual de Montagem](https://github.com/PillWatcher/Documentacao/files/5626489/Manual_de_Montagem.pdf)
 
