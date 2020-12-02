@@ -93,8 +93,6 @@
 
 - [:pencil: Folha de Estilo](https://github.com/PI2-Grupo-3/Documentacao/wiki/Folha-de-Estilo)
 
-- [:pencil: Padrões e estruturas de branchs](https://github.com/PI2-Grupo-3/Documentacao/wiki/branchs)
-
 - [:pencil: Gitflow](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%8C%B3-Gitflow)
 
 - [:pencil: Ferramentas](https://github.com/PI2-Grupo-3/Documentacao/wiki/Ferramentas)
