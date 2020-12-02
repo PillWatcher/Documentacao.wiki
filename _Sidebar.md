@@ -83,7 +83,7 @@
 
 ##### Escopo do Produto
 
-- [:pencil: Roadmap](https://github.com/PI2-Grupo-3/Documentacao/wiki/roadmap)
+- [:pencil: Roadmap](https://github.com/PillWatcher/Documentacao/wiki/Roadmap-do-Projeto)
 
 - [:pencil: Documento de Visão](https://github.com/PI2-Grupo-3/Documentacao/wiki/Documento-de-Visao)
 
