@@ -4,8 +4,8 @@
 
 ## Produto
 
-- [Vídeo Propaganda do Dispositivo](https://youtu.be/YGpxLRvhxx8)
-- [Vídeo de Apresentação do Produto](https://youtu.be/a__ncER-V8Q)
+- [:movie_camera: Vídeo Propaganda do Dispositivo](https://youtu.be/YGpxLRvhxx8)
+- [:movie_camera: Vídeo de Apresentação do Produto](https://youtu.be/a__ncER-V8Q)
 - [:pencil: Entrevista](https://github.com/PillWatcher/Documentacao/wiki/Entrevista)
 
 ## Gerencia
