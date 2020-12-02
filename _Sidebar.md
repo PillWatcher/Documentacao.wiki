@@ -34,7 +34,7 @@
 
 - [:pencil: Roadmap](https://github.com/PillWatcher/Documentacao/wiki/Roadmap-do-Projeto)
 
-- [:pencil: Manual de Montagem](https://github.com/PillWatcher/Documentacao/wiki/Manual-de-Montagem)
+- [:pencil: Manual de Montagem](https://github.com/PillWatcher/Documentacao/files/5626489/Manual_de_Montagem.pdf)
 
 
 ## Solução Estrutural :bridge_at_night:
