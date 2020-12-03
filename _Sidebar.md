@@ -22,11 +22,7 @@
 
 - [:pencil: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
 
-- [:pencil: Plano de Gerenciamento de Custos](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos)
-
 - [:pencil: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
-
-- [:pencil: Termo de Abertura do Projeto](https://github.com/PI2-Grupo-3/Documentacao/wiki/tap)
 
 - [:pencil: Estrutura Analítica do Projeto](./EAP)
 
@@ -40,7 +36,6 @@
 ## Solução Estrutural :bridge_at_night:
 
 #### Gerenciamento
-- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
 - [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-de-estruturas)
 
@@ -56,7 +51,6 @@
 ## Solução Energética :bulb:
 
 #### Gerenciamento
-- [:clipboard: Reuniões](https://github.com/PillWatcher/Documentacao/wiki/%F0%9F%93%9D-Reuni%C3%B5es-Energia)
 
 - [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
@@ -66,7 +60,6 @@
 ## Solução Eletrônica :electric_plug:
 
 #### Gerenciamento
-- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
 - [:calendar:Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
@@ -80,7 +73,6 @@
 ## Solução Tecnológica :computer:
 
 #### Gerenciamento
-- [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
 
 - [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
 
@@ -109,8 +101,6 @@
 - [:pencil: Plano de Elicitação de Requisitos](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Elicitação)
 
 - [:pencil: Rich Picture](https://github.com/PI2-Grupo-3/Documentacao/wiki/richpicture)
-
-- [:pencil: Entrevista](https://github.com/PI2-Grupo-3/Documentacao/wiki/entrevista)
 
 - [:pencil: Protótipo](https://github.com/PI2-Grupo-3/Documentacao/wiki/prototipo)
 
