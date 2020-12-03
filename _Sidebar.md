@@ -16,11 +16,11 @@
 
 - [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes)
 
-- [:notebook_with_decorative_cover:	 Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/Metodologia)
+- [:notebook_with_decorative_cover: Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/Metodologia)
 
 - [:speech_balloon: Plano de Comunicação](./Plano-de-Comunicação)
 
-- [:pencil: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
+- [:chart_with_upwards_trend: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
 
 - [:chart_with_downwards_trend: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
 
