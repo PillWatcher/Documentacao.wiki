@@ -44,8 +44,6 @@
 
 - [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-de-estruturas)
 
-- [:pencil: Plano de Gerenciamento de Risco](https://github.com/PillWatcher/Documentacao/wiki/Gerenciamento-de-Riscos)
-
 
 #### Produto
 
