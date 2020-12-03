@@ -24,7 +24,7 @@
 
 - [:chart_with_downwards_trend: Plano de Gerenciamento de Risco](https://github.com/PI2-Grupo-3/Documentacao/wiki/Gerenciamento_risco)
 
-- [:pencil: Estrutura Analítica do Projeto](./EAP)
+- [:file_folder: Estrutura Analítica do Projeto](./EAP)
 
 - [:arrows_counterclockwise: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
