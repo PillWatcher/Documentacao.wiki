@@ -48,6 +48,8 @@
 
 - [:camera: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
 
+- [:camera: CAD](https://github.com/PillWatcher/Documentacao/wiki/CAD)
+
 ## Solução Energética :bulb:
 
 #### Gerenciamento
