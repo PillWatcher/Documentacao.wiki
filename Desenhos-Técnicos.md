@@ -1,57 +1,55 @@
-[Nome do arquvo](https://github.com/PillWatcher/Documentacao/files/5638825/balancaPressao.pdf)
+[Cilindro](https://github.com/PillWatcher/Documentacao/files/5626231/OK.Cilindro.pdf)
 
-[Cilindro.pdf](https://github.com/PillWatcher/Documentacao/files/5626231/OK.Cilindro.pdf)
+[ Rampa Seletora](https://github.com/PillWatcher/Documentacao/files/5626232/OK.Rampa_Seletora.pdf)
 
-[ Rampa_Seletora.pdf](https://github.com/PillWatcher/Documentacao/files/5626232/OK.Rampa_Seletora.pdf)
+[Mancal do Fuso](https://github.com/PillWatcher/Documentacao/files/5626233/12Mancal_Fuso.pdf)
 
-[Mancal_Fuso.pdf](https://github.com/PillWatcher/Documentacao/files/5626233/12Mancal_Fuso.pdf)
+[Area de espera dos copos](https://github.com/PillWatcher/Documentacao/files/5626234/Area.de.espera.dos.copos.pdf)
 
-[Area de espera dos copos.pdf](https://github.com/PillWatcher/Documentacao/files/5626234/Area.de.espera.dos.copos.pdf)
+[Arruela do conteiner](https://github.com/PillWatcher/Documentacao/files/5626235/Arruela_conteiner.pdf)
 
-[Arruela_conteiner.pdf](https://github.com/PillWatcher/Documentacao/files/5626235/Arruela_conteiner.pdf)
+[Base dos Containers](https://github.com/PillWatcher/Documentacao/files/5626236/Base_Containers.pdf)
 
-[Base_Containers.pdf](https://github.com/PillWatcher/Documentacao/files/5626236/Base_Containers.pdf)
-
-[Canal de Guia.pdf](https://github.com/PillWatcher/Documentacao/files/5626238/Canal.de.Guia.pdf)
+[Canal de Guia](https://github.com/PillWatcher/Documentacao/files/5626238/Canal.de.Guia.pdf)
 
 
-[Canaleta_S1.pdf](https://github.com/PillWatcher/Documentacao/files/5626239/Canaleta_S1.pdf)
+[Canaleta 1](https://github.com/PillWatcher/Documentacao/files/5626239/Canaleta_S1.pdf)
 
-[Canaleta_S2.pdf](https://github.com/PillWatcher/Documentacao/files/5626240/Canaleta_S2.pdf)
+[Canaleta 2](https://github.com/PillWatcher/Documentacao/files/5626240/Canaleta_S2.pdf)
 
-[Canaleta_S3.pdf](https://github.com/PillWatcher/Documentacao/files/5626243/Canaleta_S3.pdf)
+[Canaleta 3](https://github.com/PillWatcher/Documentacao/files/5626243/Canaleta_S3.pdf)
 
-[Canaleta_s4.pdf](https://github.com/PillWatcher/Documentacao/files/5626244/Canaleta_s4.pdf)
+[Canaleta 4](https://github.com/PillWatcher/Documentacao/files/5626244/Canaleta_s4.pdf)
 
-[Canaleta_S5.pdf](https://github.com/PillWatcher/Documentacao/files/5626245/Canaleta_S5.pdf)
+[Canaleta 5](https://github.com/PillWatcher/Documentacao/files/5626245/Canaleta_S5.pdf)
 
-[Chapas_Exterior.pdf](https://github.com/PillWatcher/Documentacao/files/5626246/Chapas_Exterior.pdf)
+[Chapas Exteriores](https://github.com/PillWatcher/Documentacao/files/5626246/Chapas_Exterior.pdf)
 
-[Compartimento_Inferior.pdf](https://github.com/PillWatcher/Documentacao/files/5626247/Compartimento_Inferior.pdf)
+[Compartimento Inferior](https://github.com/PillWatcher/Documentacao/files/5626247/Compartimento_Inferior.pdf)
 
-[Comporta_Solenoide.pdf](https://github.com/PillWatcher/Documentacao/files/5626248/Comporta_Solenoide.pdf)
+[Comporta Solenoide](https://github.com/PillWatcher/Documentacao/files/5626248/Comporta_Solenoide.pdf)
 
-[ConectorContainer.pdf](https://github.com/PillWatcher/Documentacao/files/5626249/ConectorContainer.pdf)
+[Conector do Container](https://github.com/PillWatcher/Documentacao/files/5626249/ConectorContainer.pdf)
 
-[Copo.pdf](https://github.com/PillWatcher/Documentacao/files/5626250/Copo.pdf)
+[Copo](https://github.com/PillWatcher/Documentacao/files/5626250/Copo.pdf)
 
-[Eixo_Esteira.pdf](https://github.com/PillWatcher/Documentacao/files/5626251/Eixo_Esteira.pdf)
+[Eixo da Esteira](https://github.com/PillWatcher/Documentacao/files/5626251/Eixo_Esteira.pdf)
 
-[Esteira.pdf](https://github.com/PillWatcher/Documentacao/files/5626253/Esteira.pdf)
+[Esteira](https://github.com/PillWatcher/Documentacao/files/5626253/Esteira.pdf)
 
-[FunildeSaida.pdf](https://github.com/PillWatcher/Documentacao/files/5626254/FunildeSaida.pdf)
+[Funil de Saida](https://github.com/PillWatcher/Documentacao/files/5626254/FunildeSaida.pdf)
 
-[Plataforma_de_Selecao.pdf](https://github.com/PillWatcher/Documentacao/files/5626255/Plataforma_de_Selecao.pdf)
+[Plataforma de Seleção](https://github.com/PillWatcher/Documentacao/files/5626255/Plataforma_de_Selecao.pdf)
 
-[Porta_Saida.pdf](https://github.com/PillWatcher/Documentacao/files/5626256/Porta_Saida.pdf)
+[Porta de Saída](https://github.com/PillWatcher/Documentacao/files/5626256/Porta_Saida.pdf)
 
-[Reservatorio.pdf](https://github.com/PillWatcher/Documentacao/files/5626257/Reservatorio.pdf)
+[Reservatório](https://github.com/PillWatcher/Documentacao/files/5626257/Reservatorio.pdf)
 
-[Rolamento_engrenagem.pdf](https://github.com/PillWatcher/Documentacao/files/5626258/Rolamento_engrenagem.pdf)
+[Rolamento da engrenagem](https://github.com/PillWatcher/Documentacao/files/5626258/Rolamento_engrenagem.pdf)
 
-[Rolamento_fuso.pdf](https://github.com/PillWatcher/Documentacao/files/5626260/Rolamento_fuso.pdf)
+[Rolamento do fuso](https://github.com/PillWatcher/Documentacao/files/5626260/Rolamento_fuso.pdf)
 
-[S1C1.pdf](https://github.com/PillWatcher/Documentacao/files/5626261/S1C1.pdf)
+[S1C1](https://github.com/PillWatcher/Documentacao/files/5626261/S1C1.pdf)
 
 [S1C2.pdf](https://github.com/PillWatcher/Documentacao/files/5626262/S1C2.pdf)
 
