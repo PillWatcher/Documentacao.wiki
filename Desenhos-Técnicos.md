@@ -1,3 +1,5 @@
+Cada link contém um PDF com o desenho técnico respectivo da peça.
+
 [Cilindro](https://github.com/PillWatcher/Documentacao/files/5626231/OK.Cilindro.pdf)
 
 [Rampa Seletora](https://github.com/PillWatcher/Documentacao/files/5626232/OK.Rampa_Seletora.pdf)
