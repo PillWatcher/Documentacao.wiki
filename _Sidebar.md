@@ -26,7 +26,7 @@
 
 - [:pencil: Estrutura Analítica do Projeto](./EAP)
 
-- [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
+- [:gear: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
 - [:calendar: Roadmap de Projeto](https://github.com/PillWatcher/Documentacao/files/5626675/Roadmap.de.Projeto.pdf)
 
