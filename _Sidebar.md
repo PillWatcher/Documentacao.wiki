@@ -18,7 +18,7 @@
 
 - [:notebook_with_decorative_cover:	 Metodologia Adotada](https://github.com/PI2-Grupo-3/Documentacao/wiki/Metodologia)
 
-- [:pencil: Plano de Comunicação](./Plano-de-Comunicação)
+- [:speech_balloon: Plano de Comunicação](./Plano-de-Comunicação)
 
 - [:pencil: Plano de Qualidade](https://github.com/PI2-Grupo-3/Documentacao/wiki/Plano-de-Qualidade)
 
