@@ -66,13 +66,6 @@
 
 #### Projeto
 
-- [:pencil: Requisitos Iniciais](https://github.com/PillWatcher/Documentacao/wiki/Requisitos-Iniciais-Energia)
-
-- [:pencil: Escopo: Solução Energia](https://github.com/PillWatcher/Documentacao/wiki/escopo_energia)
-
-- [:pencil: TAP, EAP e Lista É/ Não É](https://github.com/PI2-Grupo-3/Documentacao/wiki/product)
-
-- [:pencil: Custos preliminares](https://github.com/PI2-Grupo-3/Documentacao/wiki/custos_energia)
 
 ## Solução Eletrônica :electric_plug:
 
