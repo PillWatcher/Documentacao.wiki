@@ -42,13 +42,13 @@
 
 #### Produto
 
-- [:pencil: Desenhos Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos)
+- [:triangular_ruler: Desenhos Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos)
 
 - [:pencil: Fluxograma Mecânico](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
 - [:camera: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
 
-- [:pencil: Simulações e Modelos CAD](https://github.com/PillWatcher/Documentacao/wiki/CAD)
+- [:open_file_folder: Simulações e Modelos CAD](https://github.com/PillWatcher/Documentacao/wiki/CAD)
 
 ## Solução Energética :bulb:
 
