@@ -48,7 +48,7 @@
 
 - [:camera: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
 
-- [:pencil: CAD](https://github.com/PillWatcher/Documentacao/wiki/CAD)
+- [:pencil: Simulações e Modelos CAD](https://github.com/PillWatcher/Documentacao/wiki/CAD)
 
 ## Solução Energética :bulb:
 
