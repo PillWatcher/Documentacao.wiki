@@ -1,6 +1,6 @@
 ﻿<h3 align="center">Documentação</h3>
 
-<img src="https://i.ibb.co/dkmHNQY/icone.png">
+<img src="https://i.ibb.co/dkmHNQY/icone.png" width="400">
 
 ## Produto
 
