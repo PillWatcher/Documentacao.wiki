@@ -32,7 +32,7 @@
 
 - [:pencil: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
-- [:pencil: Roadmap de Projeto](https://github.com/PillWatcher/Documentacao/files/5626675/Roadmap.de.Projeto.pdf)
+- [:calendar: Roadmap de Projeto](https://github.com/PillWatcher/Documentacao/files/5626675/Roadmap.de.Projeto.pdf)
 
 - [:pencil: Manual de Montagem](https://github.com/PillWatcher/Documentacao/files/5626489/Manual_de_Montagem.pdf)
 
@@ -42,7 +42,7 @@
 #### Gerenciamento
 - [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-estruturas)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-de-estruturas)
+- [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-de-estruturas)
 
 
 #### Produto
@@ -58,7 +58,7 @@
 #### Gerenciamento
 - [:clipboard: Reuniões](https://github.com/PillWatcher/Documentacao/wiki/%F0%9F%93%9D-Reuni%C3%B5es-Energia)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
+- [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma_energia)
 
 #### Projeto
 
@@ -68,7 +68,7 @@
 #### Gerenciamento
 - [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-energia)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
+- [:calendar:Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
 
 #### Produto
 
@@ -82,7 +82,7 @@
 #### Gerenciamento
 - [:clipboard: Reuniões](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-software)
 
-- [:pencil: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
+- [:calendar: Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/%F0%9F%97%93-Cronograma)
 
 #### Projeto
 
