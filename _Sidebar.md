@@ -26,7 +26,7 @@
 
 - [:pencil: Estrutura Analítica do Projeto](./EAP)
 
-- [:gear: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
+- [:arrows_counterclockwise: Fluxos de Execução](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxos)
 
 - [:calendar: Roadmap de Projeto](https://github.com/PillWatcher/Documentacao/files/5626675/Roadmap.de.Projeto.pdf)
 
@@ -44,7 +44,7 @@
 
 - [:triangular_ruler: Desenhos Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos)
 
-- [:pencil: Fluxograma Mecânico](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
+- [:arrows_counterclockwise: Fluxograma Mecânico](https://github.com/PillWatcher/Documentacao/wiki/Fluxograma-de-Estrutura-e-Transporte)
 
 - [:camera: Imagens Renderizadas](https://github.com/PillWatcher/Documentacao/wiki/Imagens-Renderizadas)
 
@@ -67,7 +67,7 @@
 
 #### Produto
 
-- [:pencil: Fluxograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
+- [:arrows_counterclockwise: Fluxograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
 
 - [:camera: Telas do Display](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-display)
 
