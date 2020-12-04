@@ -38,7 +38,6 @@
 ## Cronograma PC3
 |Ponto de Controle 3 |Atividade|Deadline|Responsável|
 |----|------|------|------|
-
 |   Roteiro do plano de testes |   Definição de roteiros de testes a fim de verificar se o sistema está atendendo os parâmetros propostos  | Nov 01, 2020|   Tiago |
 |  Revisão dos desenhos técnicos   |  | Nov 02, 2020|   Sofia e Tiago   |
 |   Manual de montagem e uso  |   Elaboração dos manuais  | Nov 05, 2020|   Sofia e Tiago  |
