@@ -1,0 +1,1 @@
+[Diagrama esquemático do carregamento da bateria e do sistema de intertravamento fonte/bateria](https://github.com/PillWatcher/Documentacao/files/5640070/diagrama_esq_bateria.pdf)
