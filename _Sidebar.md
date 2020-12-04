@@ -64,7 +64,7 @@
 
 #### Gerenciamento
 
-- [:calendar:Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/reunioes-cronograma-energia)
+- [:calendar:Cronograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Cronograma-Eletrônica)
 
 #### Produto
 
