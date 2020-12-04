@@ -39,7 +39,7 @@
 |Ponto de Controle 3 |Atividade|Deadline|Responsável|
 |----|------|------|------|
 |   Roteiro do plano de testes |   Definição de roteiros de testes a fim de verificar se o sistema está atendendo os parâmetros propostos  | Nov 01, 2020|   Tiago |
-|  Revisão dos desenhos técnicos   |  | Nov 02, 2020|   Sofia e Tiago   |
+|  Revisão dos desenhos técnicos   | Revisão dos esquemáticos desenvolvidos para integração com as demais áreas | Nov 02, 2020|   Sofia e Tiago   |
 |   Manual de montagem e uso  |   Elaboração dos manuais  | Nov 05, 2020|   Sofia e Tiago  |
 |   Diagramas de integração dos sistemas  |  Elaboração de diagramas e imagens que representem a integração de eletrônica com as demais áreas  | Nov 05, 2020| Gabriel, Sofia e Tiago |
 | Prototipagem do simulador do módulo de controle| Finalização de um modelo simulado mostrando o funcionamento dos microcontroladores e o sistema embarcado com software  | Nov 08, 2020| Gabriel |
