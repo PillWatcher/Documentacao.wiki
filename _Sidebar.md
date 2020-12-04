@@ -58,7 +58,7 @@
 
 #### Projeto
 
-- [:triangular_ruler: Diagramas Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Desenhos-T%C3%A9cnicos-energia)
+- [:triangular_ruler: Diagramas Técnicos](https://github.com/PillWatcher/Documentacao/wiki/Diagramas-T%C3%A9cnicos)
 
 ## Solução Eletrônica :electric_plug:
 
