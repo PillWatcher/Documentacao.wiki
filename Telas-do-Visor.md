@@ -1,5 +1,3 @@
-# Telas do Visor
-
 Abaixo temos o mockup das telas mostradas no visor do dispositivo:
 
 ![Tela1](./Telas-display/1.png) ![Tela2](./Telas-display/2.png) ![Tela3](./Telas-display/3.png) ![Tela4](./Telas-display/4.png)
