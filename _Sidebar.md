@@ -71,7 +71,7 @@
 
 - [:arrows_counterclockwise: Fluxograma Eletrônico](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
 
-- [:camera: Telas do Visor](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-display)
+- [:camera: Telas do Visor](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-do-Visor)
 
 
 ## Solução Tecnológica :computer:
