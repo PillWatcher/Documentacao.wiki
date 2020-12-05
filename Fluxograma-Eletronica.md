@@ -1,6 +1,6 @@
 # Arquitetura geral do sistema eletrônico
 
-[![](./fluxogramas/Fluxograma_eletronica1.jpeg)](./fluxogramas/Fluxograma_eletronica_final.png)
+[![](./fluxogramas/Fluxograma_eletronica1.jpeg)](./fluxogramas/fluxograma_eletronica_final.png)
 
 
 # Fluxograma de controle
