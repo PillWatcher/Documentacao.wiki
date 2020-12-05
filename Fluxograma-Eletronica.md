@@ -1,5 +1,10 @@
-Os seguintes fluxogramas compreendem as funcionalidades eletrônicas de sensoriamento do nosso produto.
+# Arquitetura geral do sistema eletrônico
 
-[![](./fluxogramas/Fluxograma_eletronica1.jpeg)](./fluxogramas/Fluxograma_eletronica1.jpeg)
+[![](./fluxogramas/Fluxograma_eletronica1.jpeg)](./fluxogramas/Fluxograma_eletronica_final.png)
 
-[![](./fluxogramas/Fluxograma_eletronica2.jpeg)](./fluxogramas/Fluxograma_eletronica2.jpeg)
+
+# Fluxograma de controle
+
+O fluxograma abaixo compreende ao funcionamento da lógica de controle para o dispositivo PillWatcher
+
+[![](./fluxogramas/Fluxograma_eletronica2.jpeg)](./fluxogramas/petri.pdf)
