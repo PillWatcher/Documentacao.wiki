@@ -1,10 +1,12 @@
 # Arquitetura geral do sistema eletrônico
 
+O diagrama baixo compreende a arquitetura do sistema eletrônico, mostrando a conexão entre os componentes:
+
 [![](./fluxogramas/fluxograma_eletronica_final.png)](./fluxogramas/fluxograma_eletronica_final.png)
 
 
 # Fluxograma de controle
 
-O fluxograma abaixo compreende ao funcionamento da lógica de controle para o dispositivo PillWatcher
+O fluxograma abaixo compreende ao funcionamento da lógica de controle para o dispositivo PillWatcher:
 
 [![](./fluxogramas/petri.pdf)](./fluxogramas/petri.pdf)
