@@ -69,7 +69,7 @@
 #### Produto
 - [:triangular_ruler: Diagramas Eletrônicos](https://github.com/PillWatcher/Documentacao/wiki/Diagramas-Eletr%C3%B4nicos)
 
-- [:arrows_counterclockwise: Fluxograma](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
+- [:arrows_counterclockwise: Fluxograma Eletrônico](https://github.com/PI2-Grupo-3/Documentacao/wiki/Fluxograma-eletronica)
 
 - [:camera: Telas do Display](https://github.com/PI2-Grupo-3/Documentacao/wiki/Telas-display)
 
