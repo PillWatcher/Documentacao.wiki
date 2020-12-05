@@ -1,7 +1,7 @@
 # Link para baixar os arquivos:
 
 ## Esquemáticos:
-* Com extensão PDSPRJ
+* Com extensão PDSPRJ:
 
 [Repositório pillwatcher-embarcado](https://github.com/PillWatcher/pillwatcher-embarcado/tree/main/esquematicos/arquivo-fonte-esquematico)
 
@@ -16,4 +16,5 @@
 ## PCBs:
 
 * Com extensão PDSPRJ e outros:
+
 [Repositório pillwatcher-embarcado](https://github.com/PillWatcher/pillwatcher-embarcado/tree/main/esquematicos/arquivo-alterado-pcb)
